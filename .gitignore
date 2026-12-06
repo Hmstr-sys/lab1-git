@@ -1,5 +1,3 @@
-touch .gitignore
-cat << 'EOF' > .gitignore
 # --- Результаты компиляции ---
 *.o
 *.obj
