@@ -24,21 +24,21 @@ int main() {
 
         switch (choice) {
             case 1:
-                cout << "Введите силу F и площадь S: ";
+                cout << "Введите силу F (Н) и площадь S (м^2): ";
                 cin >> F >> S;
                 if (S <= 0) {
                     cout << "Ошибка: площадь S должна быть больше нуля!\n";
                 } else {
-                    cout << "Давление = " << pressure(F, S) << "\n";
+                    cout << "Давление = " << pressure(F, S) << " Па\n";
                 }
                 break;
             case 2:
-                cout << "Введите плотность жидкости rho и глубину h: ";
+                cout << "Введите плотность жидкости rho (кг/м^3) и глубину h (м): ";
                 cin >> rho >> h;
                 if (rho < 0 || h < 0) {
                     cout << "Ошибка: плотность и глубина не могут быть отрицательными!\n";
                 } else {
-                    cout << "Гидростатическое давление = " << hydrostaticPressure(rho, h) << "\n";
+                    cout << "Гидростатическое давление = " << hydrostaticPressure(rho, h) << " Па\n";
                 }
                 break;
             case 0:
